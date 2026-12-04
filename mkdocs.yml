@@ -1,0 +1,14 @@
+site_name: My Docs
+site description: a collection of my projects
+# theme: readthedocs
+nav:
+  - Home: index.md
+  - About: about.md
+
+# theme:
+#   name: material
+#   palette:
+#     primary: 'indigo'
+#     accent: 'indigo'
+
+theme: mkdocs
